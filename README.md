@@ -308,7 +308,7 @@ repository. See [docs/authentication.md](docs/authentication.md).
 ## Compatibility
 
 This revision uses FerricStore Go SDK v0.17.0, and its integration tests run
-against FerricStore 0.12.20. It needs FerricStore 0.11.11 or newer: FQL query,
+against FerricStore 0.12.25. It needs FerricStore 0.11.11 or newer: FQL query,
 query-index, and the current typed schedule response contracts require that
 server generation.
 
