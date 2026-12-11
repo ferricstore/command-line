@@ -23,7 +23,7 @@ jobs:
       fail-fast: false
       matrix:
         go-version:
-          - 1.26.11
+          - 1.26.12
           - 1.27.x
     steps:
       - name: Check out repository
@@ -46,7 +46,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - run: go mod download
       - name: Test release version policy
@@ -75,7 +75,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - name: Run golangci-lint
         uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
@@ -95,7 +95,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - name: Build release snapshot
         uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
@@ -124,7 +124,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - name: Test CLI against protected-mode FerricStore OSS
         run: make integration-oss
@@ -146,7 +146,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - name: Test platform-sensitive packages
         run: go test ./internal/profile ./internal/credential ./internal/connection ./internal/cli
@@ -180,7 +180,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
         with:
-          go-version: 1.26.11
+          go-version: 1.26.12
           cache: true
       - name: Test username/password CLI against FerricStore HTTPS
         run: make integration-http
