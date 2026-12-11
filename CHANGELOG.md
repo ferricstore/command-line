@@ -93,6 +93,9 @@ Versioning.
   `FLOW.SPAWN_CHILDREN` as a structured command, so `ferric workflow
   spawn-children` with child values works over HTTPS. Integration tests run
   against FerricStore 0.12.20 (from 0.12.19).
+- Use FerricStore Go SDK v0.17.0 (from v0.14.1), which brings large claimed
+  payloads (over 64 KiB) to workers, Flow forks, `CompleteAndClaim` and
+  credit-based push delivery.
 
 ### Fixed
 
@@ -109,3 +112,5 @@ Versioning.
   the HTTPS and Platform API paths.
 - Build with Go 1.26.11 (from 1.26.10), which fixes GO-2026-6859 in
   `net/http`; govulncheck reported it as reachable.
+- Build with Go 1.26.12 (from 1.26.11), which fixes GO-2026-7049,
+  GO-2026-7051 and GO-2026-7052 in `net/http`.
