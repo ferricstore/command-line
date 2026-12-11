@@ -3,8 +3,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-expected_version="0.12.20"
-expected_digest="sha256:455a30eacd05af573a4828a6c2135141b9f497766c6efc2066589322ba16d349"
+expected_version="0.12.25"
+expected_digest="sha256:ec13b6c55ff5a919b65a55350121e186394f602a252489ad9dd4ddd62347697f"
 if [[ "$(tr -d '[:space:]' <FERRICSTORE_IMAGE_VERSION)" != "$expected_version" ]]; then
   echo "FERRICSTORE_IMAGE_VERSION must track the current OSS integration image" >&2
   exit 1

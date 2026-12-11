@@ -96,6 +96,7 @@ Versioning.
 - Use FerricStore Go SDK v0.17.0 (from v0.14.1), which brings large claimed
   payloads (over 64 KiB) to workers, Flow forks, `CompleteAndClaim` and
   credit-based push delivery.
+- Run the integration tests against FerricStore 0.12.25 (from 0.12.20).
 
 ### Fixed
 
